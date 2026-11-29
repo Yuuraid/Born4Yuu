@@ -42,7 +42,7 @@ label scene_2:
     nd_narrator_brown "Pelarian ini tidaklah mulus, aku harus menghindari orang-orang yang berlalu lalang di lorong ini, belum lagi aku sempat menjegal seseorang yang berpakaian serba coklat dengan lututku."
 
     nd_narrator_brown "Melesat di tempat sempit nan ramai ini membuatku kesulitan untuk melaju. Akhirnya setelah cukup panjang menyusuri lorong ini, aku melihat sebuah pintu yang dibuka di ujung sana. Nampaknya, itu adalah jalan keluar yang ku cari-cari."
-    
+        
         # show yuura normal animated at center
         # with Dissolve(2.0)
     scene inn ruang_tamu_1
