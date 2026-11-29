@@ -13,12 +13,12 @@ label scene_11:
     show josua netral at ease_custom(offscreenright, left, 10.0), idle
     show ibe netral at ease_custom(offscreenright, right, 10.0), idle
 
-    nd_narrator_brown "Aku melanjutkan perjalanan ku. Aku masih sangat bingung dengan semua yang terjadi seharian ini. Namun aku harus tetap bersikap normal agar tidak dicurigai orang-orang."
+    nd_narrator_brown "Aku melanjutkan perjalananku. Aku masih sangat bingung dengan semua yang terjadi seharian ini, namun aku harus tetap bersikap normal agar tidak dicurigai orang-orang."
 
     show josua eff_exclamation_r at speaking, left
     show ibe at idle, right
     voice voice_2_11_163_josua
-    wd_josua_brown "{font=alien}Be be Yuura tadi Ibe, gokil juga baru nyampe udah ketemu artis kita{/font}\n(Be be Yuura tadi Ibe, gokil juga baru nyampe udah ketemu artis kita)"
+    wd_josua_brown "{font=alien}Be be Yuura tadi Ibe, gokil juga baru nyampe udah ketemu artis kita{/font}\n(Be be Yuura tadi Ibe, gokil juga baru nyampe udah ketemu artis kita.)"
 
     # play sound people chatter
 
@@ -30,17 +30,17 @@ label scene_11:
     show ibe at idle
     show josua at speaking
     voice voice_2_11_163_josua
-    wd_josua_brown "{font=alien}Kok gitu? emangnya ada yang salah kah?{/font}\n(Kok gitu? emangnya ada yang salah kah?)"
+    wd_josua_brown "{font=alien}Kok gitu? emangnya ada yang salah kah?{/font}\n(Kok gitu? Emang ada yang salah kah?)"
 
     show ibe at speaking
     show josua at idle
     voice voice_2_11_164_ibe
-    wd_ibe_brown "{font=alien}Nggak, cuma firasatku saja{/font}\n(Nggak, cuma firasatku saja)"
+    wd_ibe_brown "{font=alien}Nggak, cuman firasat aja{/font}\n(Nggak, cuman firasat aja.)"
 
     show ibe at idle
     show josua at speaking
     voice voice_2_11_163_josua
-    wd_josua_brown "{font=alien}Ah ngibul kamu, mending kita beli YOYU biar kamu nggak halusinasi {/font}\n(Ah ngibul kamu, mending kita beli YOYU biar kamu nggak halusinasi lagi)"
+    wd_josua_brown "{font=alien}Ah ngibul kamu, mending kita beli YOYU biar kamu nggak halusinasi. {/font}\n(Ah ngibul kamu, mending kita beli YOYU biar kamu nggak halusinasi lagi.)"
     
     # hide ibe
     # hide josua
@@ -64,7 +64,7 @@ label scene_11:
     
     show axia at right, idle
 
-    nd_narrator_brown "(Wajahnya yang terlihat sangat lelah dengan semua ini membuatnya semakin suram. Dia berdiri diam menatap orang pacaran di taman tanpa bergeming sedikit pun.)"
+    nd_narrator_brown "(Wajahnya yang terlihat sangat lelah dengan semua ini membuatnya hawa sekitarnya makin suram. Dia berdiri diam menatap orang pacaran di taman tanpa bergeming sedikit pun.)"
     
         # Aergia
     
@@ -75,7 +75,7 @@ label scene_11:
     
     show axia sassy eff_sparkle at speaking
     voice voice_2_11_166_axiaregis
-    wd_axiaregis_brown "Kira-kira kenapa ya? Apa jangan-jangan aku suka kamu? kyahh."
+    wd_axiaregis_brown "Kira-kira kenapa ya? Apa jangan-jangan aku suka kamu? Kyahh~"
     show axia none at idle
     
     play sound sfx_api_aergia
@@ -90,22 +90,22 @@ label scene_11:
     
     show aergia at silhouette, speaking
     voice voice_2_11_167_aergia
-    wd_unknown_brown "Eh bangsat! Jijik banget anjing." 
+    wd_unknown_brown "Eh bangsat! Jijik banget anjing!" 
     
     voice voice_2_11_168_aergia
-    wd_unknown_brown "Kenapa sih lu tiap dateng tu selalu aja bikin gua kesel, hah?"
+    wd_unknown_brown "Kenapa sih lu tiap dateng tuh selalu aja bikin gua kesel, hah?"
     show aergia at silhouette, idle
     
     show axia at speaking
     voice voice_2_11_169_axiaregis
-    wd_axiaregis_brown "T-tolonggg ahhh panassss...wuhahahaha.."
+    wd_axiaregis_brown "T-Tolonggg ahhh panassss...wuhahahaha.."
     stop sound fadeout 1.0
     hide pe purple_flame flame_full with dissolve
     show axia at idle
     
     show aergia at silhouette, speaking
     voice voice_2_11_170_aergia
-    wd_unknown_brown "Cukup! jelaskan alasan lu ada sini dan pergi dari sini sekarang!"
+    wd_unknown_brown "Cukup! Jelaskan alasan lu ada sini dan pergi dari sini sekarang!"
     show aergia at silhouette, idle
         
     show axia cute at speaking
@@ -120,7 +120,7 @@ label scene_11:
         
     show axia netral at speaking
     voice voice_2_11_173_axiaregis
-    wd_axiaregis_brown "Baiklah-baiklah... Ini semua tentang Yuura."
+    wd_axiaregis_brown "Baiklah-baiklah... ini semua tentang Yuura."
     show axia at idle
     
     show aergia at silhouette, speaking
@@ -159,7 +159,7 @@ label scene_11:
 
     nd_narrator_brown "Sembari berkeliling mencari jalan keluar, aku jadi tersadar dengan seberapa janggalnya tempat ini."
 
-    nd_narrator_brown "Tidak peduli kemana pun aku pergi, selalu ada saja kejadian yang membuat orang geleng kepala."
+    nd_narrator_brown "Tidak peduli kemanapun aku pergi, selalu ada saja kejadian yang membuat orang geleng kepala,"
 
     extend " contohnya:"
 
@@ -167,12 +167,12 @@ label scene_11:
     show extras_1 netral at speak_in_mind
     show extras_2 netral at idle
     voice voice_2_11_163_josua
-    wd_unknown_brown "Weh ber! lagi ngapain?"
+    wd_unknown_brown "Weh Ber! Lagi ngapain?"
 
     show extras_2 netral at speak_in_mind
     show extras_1 netral at idle
     voice voice_2_11_164_ibe
-    wd_cyber_brown "Nyari orang bun. Liat Ivan sama Rian ga Bun?"
+    wd_cyber_brown "Nyari orang Bun. Liat Ivan sama Rian ga Bun?"
 
     show extras_1 netral at speak_in_mind
     show extras_2 netral at idle
@@ -212,7 +212,7 @@ label scene_11:
     nd_narrator_brown "Aku pikir buku tamu ini melebih-lebihkan dengan berbagai macam hobi dan detail absurd tentang pengunjungnya. Tapi tak kusangka bahwa yang ditulis benar-benar sama dengan aslinya."
 
     show yuura happy at speak_in_mind
-    nd_narrator_brown "Tapi melihat mereka, ada rasa hangat yang timbul di dadaku."
+    nd_narrator_brown "Tapi melihat mereka, ada rasa hangat yang timbul di dalam dadaku."
 
     # hide yuura with easeoutleft
 

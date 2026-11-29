@@ -15,7 +15,7 @@ label scene_10:
     pause 0.5
     play music bgm_scene1_jade_bottle volume 1.0 loop
     show yuura none at ease_custom(left, center, 0.2), idle
-    nd_narrator_brown "Meskipun aku sudah lolos dari mereka berdua. Nyatanya, dunia tidak seindah itu. Aku bertemu om-om yang tadi mengejarku. Apakah dia menungguku disini?"
+    nd_narrator_brown "Meskipun aku sudah lolos dari mereka berdua, keberuntunganku tidak bertahan selama itu. Aku bertemu om-om yang tadi mengejarku. Apakah dia menungguku disini?"
     
     camera:
         zoom 2.0
@@ -23,7 +23,7 @@ label scene_10:
         yalign 0.0
     show dityo at speaking, silhouette
     voice voice_2_10_101_dityo
-    wd_unknown_brown "Fufufufu.. Mau ke mana kamu Anee?"
+    wd_unknown_brown "Fufufufu.. mau ke mana kamu Anee?"
     
     voice voice_2_10_102_dityo
     wd_unknown_brown "Aku kan udah bilang kamu ga bakal bisa pergi dariku..."
@@ -41,7 +41,7 @@ label scene_10:
     show dityo eff_sweat_b at speaking, silhouette
     show yuura at idle
     voice voice_2_10_104_dityo
-    wd_unknown_brown "T-tapi Anee, bukannya--"
+    wd_unknown_brown "T-Tapi Anee, bukannya--"
         # show yuura shake??
     
     show yuura angry at speaking
@@ -148,7 +148,7 @@ label scene_10:
             play music bgm_scene3_pelukan volume 1.0 loop
             show yuura sad eff_pale at speaking
             show dityo at idle, silhouette
-            nd_you_brown "A-aku beneran ga sengaja… sumpah, aku tadi niatnya cuma mau ngelewatin kamu bukan buat ngancurin karya yang kamu buat."
+            nd_you_brown "A-Aku beneran ga sengaja… sumpah. Aku tadi niatnya cuma mau ngelewatin kamu, bukan ngancurin karya kamu."
             
             show dityo at speaking, silhouette
             show yuura none at idle
@@ -156,13 +156,13 @@ label scene_10:
             
             show yuura eff_sweat_b at speaking
             show dityo at idle, silhouette
-            nd_you_brown "Sumpah aku ga sengaja... A-aku beneran minta maaf..."
+            nd_you_brown "Sumpah aku ga sengaja... A-Aku beneran minta maaf..."
             
             show dityo sad at idle, silhouette
             show yuura at idle
             nd_narrator_brown "Benar... aku ingat orang ini."
             
-            nd_narrator_brown "Nama orang ini juga ada di buku tamu yang shark berikan padaku.{w} Namanya adalah..."
+            nd_narrator_brown "Nama orang ini juga ada di buku tamu yang Shark berikan padaku.{w} Namanya adalah..."
             
             show yuura at speaking
             show dityo at idle with dissolve
@@ -171,22 +171,22 @@ label scene_10:
             show dityo at speaking
             show yuura none at idle
             voice voice_2_10_118_dityo
-            nd_dityo_brown "Entahlah Anee... Aku capek banget... Bisa nggak kamu biarkan aku sendiri?"
+            nd_dityo_brown "Entahlah Anee... aku capek banget... bisa nggak kamu biarkan aku sendiri?"
             
             show yuura at speaking
             show dityo at idle
-            nd_you_brown "Iya... Sekali lagi aku minta maaf, Dityo..."
+            nd_you_brown "Iya... sekali lagi aku minta maaf, Dityo..."
 
             show dityo sad at idle
             show yuura at ease_custom(center, offscreenleft, 3.0)
-            nd_narrator_brown "Dityo berdiam diri, dia terdiam mematung tanpa berkata-kata lagi."
+            nd_narrator_brown "Dityo hanya diam, mematung tanpa berkata-kata lagi."
             
 
             nd_narrator_brown "Aku pun pergi meninggalkan dityo."
 
             scene black with dissolve
 
-            nd_narrator_black "Bohong jika aku bilang tidak merasa gundah, tapi aku harus terus mencari jalan keluar dari tempat asing ini."
+            nd_narrator_black "Bohong jika aku bilang tidak merasa gundah, tapi aku harus terus mencari jalan keluar dari tempat ini."
 
 
 
@@ -204,7 +204,7 @@ label scene_10:
             play music bgm_scene1_jade_bottle
             show axia netral at custom_sprite_pos(x=0.6), silhouette with easeinright
             show yuura scared eff_tremble_w
-            nd_narrator_brown "Entah apa yang terjadi tiba-tiba ada seseorang menepuk pundakku, orang itu mirip perempuan namun suaranya jelas laki-laki."
+            nd_narrator_brown "Entah apa yang terjadi tiba-tiba ada seseorang menepuk pundakku. Orang itu mirip perempuan, namun suaranya jelas laki-laki."
             
             camera:
                 zoom 2.0
@@ -213,7 +213,7 @@ label scene_10:
             show yuura at idle
             show axia at speaking, silhouette
             voice voice_2_10_120_axiaregis
-            wd_unknown_brown "HAWOOOO ANYEEE, KAMU LAGI APAAA? IHHH SENENG BANGET DEH RASANYA KETEMU ANYEE DI SINI."
+            wd_unknown_brown "HAWOOOO ANYEEE, KAMU LAGI APAAA? IHHH SENENG BANGET DEH RASANYA KETEMU ANYEE DI SINI~"
 
             camera:
                 zoom 1.0
@@ -231,9 +231,11 @@ label scene_10:
             show axia at right with ease
             pause 0.3
             show yuura at face_flip, speak_in_mind
-            nd_narrator_brown "Mendengar suaranya saja membuat bulu kudukku langsung berdiri."
+            nd_narrator_brown "Mendengar suaranya saja membuat bulu kudukku berdiri."
             
-            nd_you_brown "(Orang ini kayaknya Axiaregis deh, sesuai deskripsi di buku tamu.)"
+            #nd_you_brown "(Orang ini kayaknya Axiaregis deh, sesuai deskripsi di buku tamu.)"
+
+            nd_you_brown "(Jika mengikuti deskripsi yang tercantum di buku tamu, orang ini harusnya Axiaregis.)"
             
             show yuura at face_flip, idle
             show axia cute eff_sparkle at speaking with dissolve
@@ -254,7 +256,7 @@ label scene_10:
             play music bgm_scene15_catastrophe
             scene transition_screen orange concentrationline02_w with fade
             show yuura scared eff_tremble_w at ease_custom(offscreenright, center, 0.5), zorder 2
-            nd_narrator_brown "Mendengar itu, membuat ku jijik sekaligus kesal melihat tingkah orang ini. Aku segera mempercepat langkah kaki ku untuk pergi menghindarinya. Tapi entah mengapa, dia bergerak lebih cepat."
+            nd_narrator_brown "Mendengar itu, membuat ku jijik sekaligus kesal dengan orang ini. Aku segera mempercepat langkah kakiku untuk pergi menghindar, tapi entah bagaimana, dia mampu bergerak lebih cepat dari ku."
             
             show axia cute eff_sparkle at ease_custom(offscreenright, left, 0.5), speaking
             voice voice_2_10_124_axiaregis
@@ -345,7 +347,7 @@ label scene_10:
             show axia at custom_sprite_pos(x=0.9) with ease
             pause 0.2
             show yuura at custom_sprite_pos(x=0.3) with ease
-            nd_narrator_brown "Meski orang itu berteriak teriak minta tolong, tapi rasanya malah diriku yang berada dalam bahaya"
+            nd_narrator_brown "Meski orang itu berteriak teriak minta tolong, tapi rasanya malah aku yang sedang dalam bahaya."
 
             # play music bgm_scene1_rock volume 1.0 loop
 
@@ -404,19 +406,19 @@ label scene_10:
             show shark netral at right, speaking
 
             voice voice_2_10_136_shark
-            wd_shark_brown "A-anee kamu gapapa?"
+            wd_shark_brown "A-Anee kamu ga papa?"
             
             show yuura scared eff_pale at face_flip, speaking
             hide shark_n_sequence
             show shark netral at right, idle
             nd_you_brown "APAAN SIH INI TEMPAT?! KENAPA COBA BANYAK BANGET KEANEHAN DI SINI??! TADI OM-OM LAH, TERUS PEREMPUAN YANG SUARANYA LAKI-LAKI LAH"
             
-            nd_you_brown "SEKARANG APA LAGI? SEEKOR HIU YANG BISA BERUBAH WUJUD?? BISAKAH TEMPAT INI NORMAL DIKIT GITU?!"
+            nd_you_brown "SEKARANG APA LAGI? HIU YANG BISA BERUBAH WUJUD?? BISAKAH TEMPAT INI NORMAL DIKIT GITU?!"
             
             show shark at speaking
             show yuura none at face_flip, idle
             voice voice_2_10_139_shark
-            wd_shark_brown "T-tapi anee, i-inikan tempatmu sendiri."
+            wd_shark_brown "T-Tapi anee, i-inikan tempatmu sendiri."
             
             show layer master at shake
             show shark scared at idle
@@ -469,13 +471,13 @@ label scene_10:
                     show yuura at idle
                     show shark netral at speaking
                     voice voice_2_10_146_shark
-                    wd_shark_brown "A-anee... Jangan nangis, a-aku tau i-ini sangat berat untuk anee, t-tapi a-aku yakin anee bisa kok ngelewatin semuanya."
+                    wd_shark_brown "A-Anee... Jangan nangis, a-aku tau i-ini sangat berat untuk anee, t-tapi a-aku yakin anee bisa kok ngelewatin semuanya."
                         # show yuura nangis
                         # play sound hiks
                     
                     show yuura at speaking
                     show shark at idle
-                    nd_you_brown "*hiks"
+                    nd_you_brown "*hiks*"
                     
                     show yuura at idle
                     show shark happy at speaking
@@ -502,7 +504,7 @@ label scene_10:
                     show yuura at idle
                     show shark at speaking
                     voice voice_2_10_148_shark
-                    wd_shark_brown "Ini anee, kamu inget ini ga?"
+                    wd_shark_brown "Ini anee, kamu inget ini gak?"
                     
                     show yuura at idle
                     show shark at idle
@@ -510,11 +512,11 @@ label scene_10:
                     
                     show yuura at speaking
                     show shark at idle
-                    nd_you_brown "A-aku ga terlalu inget."
+                    nd_you_brown "A-Aku gak terlalu inget."
                         # scene black with dissolve(1.0)
                         # show yuura at center with dissolve(1.0)
                     
-                    nd_you_brown "(AHHH BODOH BANGET HARUSNYA AKU PURA PURA TAU)"
+                    nd_you_brown "(AHHH BODOH BANGET HARUSNYA AKU PURA-PURA TAU)"
 
                     hide foto_bersama 
                     hide dark_overlay
@@ -527,7 +529,7 @@ label scene_10:
                     show yuura at idle
                     show shark at speaking
                     voice voice_2_10_150_shark
-                    wd_shark_brown "Anee... Kamu tau ga...?"
+                    wd_shark_brown "Anee... kamu tau ga...?"
                     
                     play music bgm_scene4 fadein 1.0
 
@@ -543,10 +545,10 @@ label scene_10:
                     
                     show shark netral eff_heart
                     voice voice_2_10_153_shark
-                    wd_shark_brown "T-tapi bukannya gimana-gimana ya...em...cuma suaranya anee itu bagus banget...{nw}"
+                    wd_shark_brown "T-Tapi bukannya gimana-gimana ya...em...cuma suaranya anee itu bagus banget...{nw}"
                     
                     voice voice_2_10_154_shark
-                    wd_shark_brown "Dan anee juga imut...terus em...ahh banyak dah.{nw}"
+                    wd_shark_brown "Dan anee juga imut...terus em... ahh banyak dah.{nw}"
                     
                     camera:
                         zoom 2.0
@@ -566,7 +568,7 @@ label scene_10:
                     show yuura none at idle
                     show shark at speaking
                     voice voice_2_10_156_shark
-                    wd_shark_brown "H-hah a-apaan sih! Diem deh lu, Yuur."
+                    wd_shark_brown "H-Hah a-apaan sih! Diem deh lu, Yuur."
                     
                     camera:
                         zoom 2.0
@@ -583,7 +585,7 @@ label scene_10:
                     show yuura at idle
                     show shark eff_sweat_w at speaking
                     voice voice_2_10_158_shark
-                    wd_shark_brown "A-apaan sih! Udah deh, yang penting sekarang udah tenang, kan?"
+                    wd_shark_brown "A-Apaan sih! Udah deh, yang penting sekarang udah tenang, kan?"
                     
                     camera:
                         zoom 1.0
@@ -591,14 +593,14 @@ label scene_10:
                         yalign 0.0
                     show yuura at speaking
                     show shark none at idle
-                    nd_you_brown "Ya... Terima kasih Shark... Kusudah lebih baik sekarang."
+                    nd_you_brown "Ya... makasih ya Shark... aku udah jauh lebih baik sekarang."
                     
-                    nd_you_brown "Tapi sepertinya aku masih butuh udara segar, Shark."
+                    nd_you_brown "Tapi, sepertinya aku masih butuh udara segar."
                     
                     show yuura at idle
                     show shark eff_sweat_w at speaking
                     voice voice_2_10_161_shark
-                    wd_shark_brown "K-kalo gitu boleh ga aku antar kamu?"
+                    wd_shark_brown "K-Kalo gitu boleh ga aku antar kamu?"
                     
                     show yuura at speaking
                     show shark none at idle
@@ -610,7 +612,7 @@ label scene_10:
                     
                     show yuura at ease_custom(center, offscreenleft, 2.0), idle
                     show shark at idle
-                    nd_narrator_brown "Aku berjalan pergi meninggalkan lorong-lorong menuju pintu teras."
+                    nd_narrator_brown "Aku berjalan pergi meninggalkan lorong-lorong dan menuju pintu teras."
 
                     stop music fadeout 2.0
 

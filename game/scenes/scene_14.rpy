@@ -124,7 +124,7 @@ label scene_14:
     scene cg_arc_3_scene_14_shoot_3 with Flash
 
     
-    nd_narrator_brown "Dia berbalik dan menangkis tendangan mendadak dari pria yang berpakaian serba coklat yang membuat pria itu mundur beberapa langkah, sedangkan lengan Seiya sedikit berasap akibat tendangan tersebut."
+    nd_narrator_brown "Dia berbalik dan menangkis tendangan mendadak dari pria yang berpakaian serba coklat yang membuat pria itu mundur beberapa langkah, lengan Seiya sedikit berasap akibat tendangan tersebut."
 
 
     scene inn lorong malam
@@ -222,7 +222,7 @@ label scene_14:
     
     nd_narrator_brown "Aku melihat senyum lebar di wajah Akasyah yang berhasil mengungkap fakta yang selama ini kututupi."
     
-    nd_narrator_brown "Badanku gemetar karena merasa takut bahwa aku tidak akan bisa keluar dari sini hidup-hidup, aku menoleh ke arah Seiya dan mulai melihat raut wajah ragu padanya."
+    nd_narrator_brown "Badanku gemetar karena merasa takut bahwa aku tidak akan bisa keluar dari sini hidup-hidup. Aku menoleh ke arah Seiya dan mulai melihat raut wajah ragu padanya."
     
     play sound sfx_move
     show seiya at custom_sprite_pos(x=0.6)
@@ -385,7 +385,7 @@ label scene_14:
     #     zoom 1 xalign 0.5 yalign 0.5
     # with Dissolve(.15)
 
-    nd_narrator_black "Tak tinggal diam, Seiya melancarkan serangan berupa sihir proyektil yang mengarah ke Akasyah."
+    nd_narrator_black "Tak tinggal diam, Seiya melancarkan sihir proyektil yang mengarah ke Akasyah."
     
     scene inn lorong malam
     show akasyah angry at center

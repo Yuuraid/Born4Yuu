@@ -20,9 +20,9 @@ label scene_13:
         xalign 0.55
         yalign 0.25
     show yuura scared eff_sweat_w
-    nd_narrator_brown "Apa jangan-jangan fakta bahwa aku berpura-pura menjadi Yuura sudah tersebar?"
+    nd_narrator_brown "Apakah fakta bahwa aku hanya berpura-pura menjadi Yuura sudah tersebar?"
     
-    nd_narrator_brown "Tepat ketika aku sedang melamun, aku mendengar suara langkah kaki yang cepat menghampiriku."
+    nd_narrator_brown "Tepat ketika aku sedang melamun, aku mendengar suara langkah kaki dengan cepat menghampiriku."
 
     camera:
         zoom 1.0

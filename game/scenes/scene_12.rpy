@@ -25,19 +25,19 @@ label scene_12:
     with dissolve
     voice voice_2_12_181_aergia_1
     # wd_unknown_brown "Halo anee... Tidak. {w=0.5}Yuura... Apa kabar?"
-    wd_unknown_brown "ehh halo~{nw}"
+    wd_unknown_brown "Ehh haloo~{nw}"
     show aergia smile_cool
     voice voice_2_12_181_aergia_2
-    extend " eh.. uuhh ma-maksudnya Yuura, apa kabar yuur? hehe"
+    extend " Eh.. uuhh ma-maksudnya Yuura, apa kabar Yuur? Hehe."
     show aergia at idle
 
     show yuura eff_sweat_w
-    nd_narrator_brown "Aku terdiam sejenak, mencoba mencari tahu orang ini dari buku tamu yang kubawa."
+    nd_narrator_brown "Aku terdiam sejenak, mencoba mencari nama orang ini di dalam buku tamu yang kubawa."
     
-    nd_narrator_brown "Sayangnya, di dalamnya tidak ada informasi apa pun mengenai orang ini."
+    nd_narrator_brown "Sayangnya, di dalamnya tidak ada informasi apapun mengenai orang ini."
         
     show yuura scared at face_flip, speaking
-    nd_you_brown "Ah... H-halo... {w}eh...mh..."
+    nd_you_brown "Ah... ha-halo... {w}eh...mh..."
     show yuura none at face_flip, idle
 
     # show aergia eff_question_mark_r at speaking
@@ -47,11 +47,11 @@ label scene_12:
 
     show aergia smile_normal eff_question_mark_r at speaking
     voice voice_2_12_183_aergia_1
-    wd_unknown_brown "Lololololoh? Kamu cari aku dibuku tamu?{nw}"
+    wd_unknown_brown "Lololololoh? Kamu cari aku di buku tamu?{nw}"
     
     show aergia sad eff_sweat_b
     voice voice_2_12_183_aergia_2
-    extend " Padahal gua ga pernah ditulis disana sama lu...{nw}"
+    extend " Padahal gua ga pernah ditulis di sana sama lu...{nw}"
     
     show aergia netral eff_question_mark_r
     voice voice_2_12_183_aergia_3
@@ -59,7 +59,7 @@ label scene_12:
     show aergia none at idle
         
     show yuura at face_flip, speaking
-    nd_you_brown "A-ah g-ga dong, tentu saja aku tahu."
+    nd_you_brown "A-Ah g-ga dong! Tentu saja aku tahu."
     
     show yuura eff_sweat_w at face_flip, speak_in_mind
     camera:
@@ -92,11 +92,13 @@ label scene_12:
     show aergia at idle
     
     nd_narrator_brown "Dia menatapku dengan sangat tajam. Aku mulai merasa sedikit merinding."
-    nd_narrator_brown "Nampaknya, orang ini sudah sangat curiga denganku. Tapi, dia tiba-tiba mulai tertawa tanpa alasan yang jelas."
+    nd_narrator_brown "Kelihatannya orang ini sudah sangat curiga denganku."
+    
+    nd_narrator_brown "Tepat ketika aku sedang berpikir, dia tiba-tiba tertawa tanpa alasan yang jelas."
     
     show aergia netral at speaking
     voice voice_2_12_186_aergia_1
-    wd_unknown_brown "Hahaha... Bercanda kok, Yuur. Gua pasti tahu lu tuh lagi capek banget. Lu ga mungkin kan lupa sama gua, iya kan? {nw=0.5}"
+    wd_unknown_brown "Hahaha... bercanda kok, Yuur. Gua pasti tahu lu tuh lagi capek banget. Lu ga mungkin kan lupa sama gua, iya kan? {nw=0.5}"
     show aergia psycho at shake
     play music bgm_scene15_judgment volume 1.0 loop fadein 1.0
     $ renpy.music.set_volume(0.4, channel="music")
@@ -115,7 +117,7 @@ label scene_12:
 
     show aergia netral at speaking
     voice voice_2_12_189_aergia_1
-    wd_aergia_brown "Nahhhh kan inget,{nw}"
+    wd_aergia_brown "Nahh kan inget,{nw}"
     show aergia smile_cool eff_question_mark_r
     voice voice_2_12_189_aergia_2
     extend " eh tapi kok...{nw}"
@@ -126,13 +128,14 @@ label scene_12:
     extend " kok rasanya ada yang aneh ya..{nw}"
     show aergia sad
     voice voice_2_12_189_aergia_5
-    extend " lu...lu beneran yuura kan?"
+    extend " lu...lu beneran Yuura kan?"
     show aergia at idle
 
     show yuura at face_flip, speaking
     nd_you_brown "!!!"
     
-    nd_you_brown "A-apa maksudmu? A-aku Yuura, kok!"
+    #nd_you_brown "A-Apa maksudmu? A-aku Yuura, kok!"
+    nd_you_brown "A-Apaan coba! I-Iyalah, aku Yuura, kok!"
     show yuura at face_flip, idle
         
     show aergia angry eff_angry at speaking
@@ -144,7 +147,7 @@ label scene_12:
     show aergia at idle
         
     show yuura at face_flip, speaking
-    nd_you_brown "B-bukan begitu, cuma terlalu mendadak jadinya aku kaget."
+    nd_you_brown "B-Bukan begitu, cuma terlalu mendadak aja, jadinya aku kaget."
     show aergia at idle
     show yuura at face_flip, idle
 
@@ -235,7 +238,7 @@ label scene_12:
 
     nd_narrator_brown "Sekali lagi aku melihat botol yang ku pegang ini. "
 
-    nd_you_brown "... apa sebaiknya aku kembalikan saja ya?"
+    nd_you_brown "...apa sebaiknya aku kembalikan saja ya?"
 
     nd_narrator_brown "Barang ini pasti juga berharga bagi mereka. Khususnya dengan Yuura yang tidak ada di sini."
 
@@ -247,9 +250,9 @@ label scene_12:
         yalign 0.0
     with dissolve
 
-    nd_you_brown "... aku juga sudah tahu jalan keluarnya."
+    nd_you_brown "...lagian aku juga sudah tahu jalan keluarnya."
 
-    nd_narrator_brown "Aku rasa mengembalikan barang ini pada tempatnya takkan jadi masalah."
+    nd_narrator_brown "Yah, aku rasa mengembalikan barang ini pada tempatnya gak akan rugi juga."
 
     hide yuura
     show yuura netral at idle, left
@@ -257,7 +260,7 @@ label scene_12:
     pause 0.3
     hide yuura with easeoutleft
 
-    nd_narrator_brown "Pada akhirnya aku mengurungkan niatku untuk pergi, dan mengembalikan botol ini."
+    nd_narrator_brown "Pada akhirnya aku menunda niatku untuk pergi dan mengembalikan botol ini."
     
     stop music
 
