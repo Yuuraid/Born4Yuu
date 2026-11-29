@@ -257,7 +257,8 @@ label scene_12:
     hide yuura
     show yuura netral at idle, left
     with dissolve
-    pause 0.3
+    # pause 0.3
+    $ renpy.pause(1.5, hard=True)
     hide yuura with easeoutleft
 
     nd_narrator_brown "Pada akhirnya aku menunda niatku untuk pergi dan mengembalikan botol ini."

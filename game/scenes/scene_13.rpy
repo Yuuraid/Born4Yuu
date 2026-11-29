@@ -2,6 +2,7 @@
 
 label scene_13:
 
+    camera
     scene inn resepsionis
     with Dissolve(1.0) 
 
@@ -47,7 +48,8 @@ label scene_13:
     
     scene inn resepsionis
     show yuura scared none at face_flip, center
-    pause 0.2
+    # pause 0.2
+    $ renpy.pause(0.2, hard=True)
     # play sound sfx_action_whoosh_scene13_16
     # show yuura at face_flip, ease_custom(center, left, 0.25)
 
@@ -57,7 +59,8 @@ label scene_13:
     show pe purple_flame flame_full at custom_sprite_pos(x=0.5, y=0.5), silhouette
     show yuura at face_flip, consumed_by_darkness
 
-    pause 0.2
+    # pause 0.2
+    $ renpy.pause(0.2, hard=True)
     hide pe purple_flame flame_full with dissolve
     # scene inn resepsionis with fast_fade
 
@@ -70,7 +73,8 @@ label scene_13:
     show akasyah angry at left, idle with easeinleft
     show dityo angry at right, idle with easeinright
     
-    pause 0.5
+    # pause 0.5
+    $ renpy.pause(0.5, hard=True)
     show akasyah eff_angry at speaking
     voice voice_3_13_197_akasyah
     nd_akasyah_brown "BRENGSEK SEIYA!!!"

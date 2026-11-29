@@ -12,7 +12,8 @@ label scene_9:
     scene inn lorong lantai_2
     show akasyah netral at right
     with fade
-    pause 1.0
+    # pause 1.0
+    $ renpy.pause(1.0, hard=True)
     show yuura netral at center, face_flip with easeinleft
     show layer master at shake
     play sound sfx_punch_impact_03
@@ -55,7 +56,8 @@ label scene_9:
     nd_you_brown "Kurang ajar kamu ya! Kupukul-pukulin juga kamu!"
     
     show yuura at center with ease
-    pause 0.3
+    # pause 0.3
+    $ renpy.pause(0.3, hard=True)
     show yuura at left with ease
     nd_narrator_brown "Aku berusaha mendorong orang itu. Tapi karena tubuhku kecil dan PENDEK, aku tidak bisa membuatnya bergeser."
     
@@ -76,7 +78,8 @@ label scene_9:
     stop music
     show akasyah at idle
     show pe punch yellow transparent with CropMove(0.2, "wipeleft")
-    pause 0.2
+    # pause 0.2
+    $ renpy.pause(0.2, hard=True)
     hide pe punch yellow
     show akasyah at idle, zorder 5
     show yuura scared none at custom_sprite_pos(x=-0.5)

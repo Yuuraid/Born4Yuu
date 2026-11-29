@@ -2,10 +2,7 @@
 
 label scene_19:
     play music bgm_scene4 volume 1.0 fadein 1.0
-    camera:
-        zoom 1.0
-        xalign 0.5
-        yalign 0.5
+    camera
     scene inn resepsionis 
     # play sound barang ditaruh
     show yuura scared at face_flip, left, idle
@@ -204,13 +201,13 @@ label scene_19:
         yalign 0.0
         ease 2.0 yalign 0.3
     # show yuura angry eff_angry
-    wd_yuura_brown "Kalian ini...{w=1}{nw}"
+    wd_yuura_brown "Kalian ini..."
     # show yuura at shake
     scene cg_arc_3_scene_19_credit:
         zoom 1.5
         xalign 0.5
         yalign 0.5
-    wd_yuura_brown "{size=+30}WOIII KU PUKUL KALIAN YAH{/size}{w=1}{nw}"
+    wd_yuura_brown "{size=+30}WOIII KU PUKUL-PUKULIN\nYAH KALIAN{/size}{w=1}"
     # hide seiya
     # show yuura at idle
     # show aergia netral at right, shake, speaking
@@ -229,56 +226,79 @@ label scene_19:
     
     scene white with dissolve
 
-    # use navigation
-    show screen centered_typewriter("Kita adalah keluarga", speed=20) with dissolve
-
-    pause
-
     show screen centered_typewriter("Keluarga aneh yang menghuni sebuah penginapan sederhana.", speed=20) with dissolve
 
     pause
 
-    show screen centered_typewriter("Banyak orang \ndatang dan pergi.", speed=15) with dissolve
+    show screen centered_typewriter("Datang membawa cerita dan warna bagaimana mereka sampai \ndi tempat ini.", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("Namun pengunjung-\npengunjung baru datang dan mengisi penginapan dengan \nwarna yang unik,", speed=15) with dissolve
+    show screen centered_typewriter("Ada yang belok,", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("dan begitulah \nkita tetap menjadi diri kita.", speed=15) with dissolve
+    show screen centered_typewriter("Ada yang halu,", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("bagaimanapun ___ Yuura.", speed=15) with dissolve
+    show screen centered_typewriter("Ada yang melepas lelah,", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("bagaimanapun (wujud) Yuura.", speed=15) with dissolve
+    show screen centered_typewriter("Ada yang kerja,", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("bagaimanapun (pilihan) Yuura.", speed=15) with dissolve
+    show screen centered_typewriter("Ada yang durhaka,", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("bagaimanapun (adanya) Yuura.", speed=15) with dissolve
+    show screen centered_typewriter("Ada pun yang tsundere.", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("Kita tetap..", speed=15) with dissolve
+    show screen centered_typewriter("Tapi..", speed=15) with dissolve
+    
+    pause
+
+    show screen centered_typewriter("Ada satu hal yang pasti", speed=15) with dissolve
+    
+    pause
+
+    show screen centered_typewriter("Bagaimanapun ___ Yuura.", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("menjadi Yuuraid yang terus \nmemilih Yuura Yozakura.", speed=15) with dissolve
+    show screen centered_typewriter("Bagaimanapun (wujud) Yuura.", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("karena kita.", speed=15) with dissolve
+    show screen centered_typewriter("Bagaimanapun (pilihan) Yuura.", speed=15) with dissolve
 
     pause
 
-    show screen centered_typewriter("Born4Yuu.", speed=15) with dissolve
+    show screen centered_typewriter("Bagaimanapun (adanya) Yuura.", speed=15) with dissolve
+
+    pause
+
+    show screen centered_typewriter("Mereka akan terus punya alasan..", speed=15) with dissolve
+
+    pause
+
+    show screen centered_typewriter("Alasan untuk terus memilih dan jatuh cinta lagi dan lagi pada \nYuura Yozakura.", speed=15) with dissolve
+
+    pause
+
+    show screen centered_typewriter("Karena penginapan bukan \nsekedar rumah singgah", speed=15) with dissolve
+
+    pause
+
+    show screen centered_typewriter("Tapi panggung dimana \nYuura Yozakura bersinar.", speed=15) with dissolve
+
+    pause
+
+    show screen centered_typewriter("#Born4Yuu", speed=15) with dissolve
 
     pause
 

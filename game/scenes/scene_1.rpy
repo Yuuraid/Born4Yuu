@@ -1,10 +1,19 @@
 # The script of the game goes in this file.
 
 label scene_1:
-    # scene black
+    camera
+    scene black
+    $ renpy.pause(0.4, hard=True)
 
     # scene vid_intro
-    $ renpy.movie_cutscene("assets/videos/intro.webm")
+    # $ renpy.movie_cutscene("assets/videos/intro.webm")
+    stop music
+    scene vid_intro:
+        xalign 0.5
+        yalign 0.5
+    with fade
+    # $ renpy.pause(15, hard=True)
+    $ renpy.pause(22, hard=True)
 
     $ config.allow_skipping = True
 
@@ -38,6 +47,9 @@ label scene_1:
     
     play sound sfx_expression_drowsy
     show yuura netral eff_drowsy_w at jump_in_bottom(duration=2.0), speaking
+
+    $ renpy.pause(2.0, hard=True)
+
     nd_you_brown "Iya iya... Hooam..." 
 
     camera:

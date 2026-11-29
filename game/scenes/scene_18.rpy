@@ -1,6 +1,12 @@
 # label start:
 
 label scene_18:
+    # camera:
+    #     zoom 1.0
+    #     xalign 0.5
+    #     yalign 0.5
+    camera
+    # $ config.allow_skipping = True
     scene black with dissolve
     # $ renpy.music.set_volume(0.01, channel="rocket_audio")
     pause 0.2
@@ -190,7 +196,8 @@ label scene_18:
     show kuda_nill behind rian at ease_custom(offscreenleft, offscreenright, 0.7):
         yalign -2.0
         xzoom -1
-    pause 0.2
+    # pause 0.2
+    $ renpy.pause(0.2, hard=True)
     show axia at ease_custom(right, offscreenright, 0.5)
     show layer master at shake
     
@@ -305,10 +312,12 @@ label scene_18:
 
     play sound sfx_punch_12
     show cg_arc_3_scene_18_yuura_nahan_shoot_1 with Flash
-    pause 0.1
+    # pause 0.1
+    $ renpy.pause(0.1, hard=True)
     play sound sfx_punch_12
     show cg_arc_3_scene_18_yuura_nahan_shoot_2 with Flash
-    pause 0.1
+    # pause 0.1
+    $ renpy.pause(0.1, hard=True)
     play sound sfx_action_sweeping_blow_scene16
     $ unlock_cg("cg_arc_3_scene_18_yuura_nahan_shoot_3")
     show cg_arc_3_scene_18_yuura_nahan_shoot_3 with slash
@@ -552,16 +561,22 @@ label scene_18:
     
     wd_yuura_brown "Kamu imut deh."
     show yuura at idle
+    camera:
+        zoom 2.0
+        xalign 1.0
+        yalign 0.1
     show shark eff_heart at speaking
     voice voice_3_18_659_shark
     wd_shark_brown "D-dihh...  Diem deh..."
     show shark none at idle
     # stop music
     # play music scene 4
-    
     nd_narrator_brown "Aku tertawa kecil karena merasa sangat senang menjahili dirinya."
     
-    scene garden_fight_3 with fade
+    
+    scene garden_fight_3
+    camera
+    with fade
 
     show aergia netral at custom_sprite_pos(x=0.7), idle with easeinright
     show dawam netral behind aergia at custom_sprite_pos(x=1.1), idle with easeinright
@@ -701,7 +716,7 @@ label scene_18:
     camera:
         zoom 2.0
         xalign 0.5
-        yalign 0.45
+        yalign 0.35
     show yuura happy at center, speaking
     wd_yuura_brown "Emang yah, Yuuraid itu aneh banget hahaha."
 
@@ -710,7 +725,7 @@ label scene_18:
     camera:
         zoom 2.0
         xalign 0.2
-        yalign 0.45
+        yalign 0.35
     show akasyah smug at left, speaking
     voice voice_3_18_682_akasyah
     wd_akasyah_brown "Nah gitu dong, Yuur! Ketawa hehe."

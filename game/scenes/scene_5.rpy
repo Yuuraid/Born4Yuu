@@ -1,6 +1,7 @@
 # label start:
 
 label scene_5:
+    camera
     show yuura netral eff_exclamation_y at face_flip
 
     nd_narrator_brown "Setelah ditinggal oleh Haruto, pandanganku tertuju di gerbang tempat ini."
@@ -33,7 +34,8 @@ label scene_5:
         yalign 0.3
     with dissolve
 
-    pause 0.2
+    # pause 0.2
+    $ renpy.pause(0.2, hard=True)
 
     show yuura hurt eff_confused at custom_sprite_pos(x=0.4) with ease
 

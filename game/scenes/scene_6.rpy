@@ -1,10 +1,12 @@
 # label start:
 
 label scene_6:
+    camera
     $ renpy.music.set_volume(1.0, channel="music")
     play music bgm_scene1_jade_bottle volume 1.0 loop
     scene inn kamar_yuura morning with eye_open
-    pause 1.0
+    # pause 1.0
+    $ renpy.pause(1.0, hard=True)
     show layer master at shake
     
     nd_you_brown "Ughhh... kepalaku sakit banget..."
@@ -14,6 +16,7 @@ label scene_6:
         xalign 0.45
         yalign 0.3
     show yuura hurt eff_tremble_w at jump_in_bottom(duration=2.0), speaking
+    $ renpy.pause(2.0, hard=True)
     nd_narrator_brown "Aku terbangun dari pingsanku, entah sudah berapa lama tapi aku masih merasakan sakit disekujur tubuhku."
     
     show yuura eff_question_mark_r
@@ -109,7 +112,8 @@ label scene_6:
     scene inn kamar_yuura morning with fade
     stop music fadeout 2.0
     show yuura happy eff_sparkle at ease_custom(offscreenright, center, 1.8)
-    pause 1.8
+    # pause 1.8
+    $ renpy.pause(1.8, hard=True)
     # show yuura netral none
 
     $ config.allow_skipping = True
@@ -168,7 +172,8 @@ label scene_6:
         xalign 0.7
         yalign 0.3
     with dissolve
-    pause 0.3
+    # pause 0.3
+    $ renpy.pause(0.3, hard=True)
     show yuura at ease_custom(center, offscreenright, 1.8)
     nd_narrator_brown "Aku keluar dari kamar, mengambil makanan yang dia bawakan."
 

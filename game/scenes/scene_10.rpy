@@ -12,7 +12,8 @@ label scene_10:
     with fade
 
     show yuura scared at ease_custom(offscreenright, left, 0.5), idle
-    pause 0.5
+    # pause 0.5
+    $ renpy.pause(0.5, hard=True)
     play music bgm_scene1_jade_bottle volume 1.0 loop
     show yuura none at ease_custom(left, center, 0.2), idle
     nd_narrator_brown "Meskipun aku sudah lolos dari mereka berdua, keberuntunganku tidak bertahan selama itu. Aku bertemu om-om yang tadi mengejarku. Apakah dia menungguku disini?"
@@ -63,7 +64,8 @@ label scene_10:
     # pause 0.2
     show yuura none at center with ease
 
-    pause 0.4
+    # pause 0.4
+    $ renpy.pause(0.4, hard=True)
     # nd_narrator_brown "Aku berusaha menerobos melewati orang itu, tapi sayangnya, mahakarya yang ia bawa tersenggol dan hancur."
         # nd_you_brown "DIEM! (Aku memukul tangan Dityo dan bikin mahakaryanya jatuh.)"
     
@@ -229,7 +231,8 @@ label scene_10:
             show axia at idle, silhouette
             show yuura at ease_custom(center, left, 0.3)
             show axia at right with ease
-            pause 0.3
+            # pause 0.3
+            $ renpy.pause(0.3, hard=True)
             show yuura at face_flip, speak_in_mind
             nd_narrator_brown "Mendengar suaranya saja membuat bulu kudukku berdiri."
             
@@ -275,7 +278,8 @@ label scene_10:
             
             show axia at idle
             show yuura at face_flip
-            pause 0.2
+            # pause 0.2
+            $ renpy.pause(0.2, hard=True)
             nd_you_brown "DIEM!"
             
             show yuura at custom_sprite_pos(x=0.6) with ease
@@ -345,7 +349,8 @@ label scene_10:
             # nd_narrator_brown "Semua orang menatapku, membuatku panik dengan orang yang sangat banyak, aku berusaha untuk lari, tapi sayangnya aku terkepung oleh banyak orang."
 
             show axia at custom_sprite_pos(x=0.9) with ease
-            pause 0.2
+            # pause 0.2
+            $ renpy.pause(0.2, hard=True)
             show yuura at custom_sprite_pos(x=0.3) with ease
             nd_narrator_brown "Meski orang itu berteriak teriak minta tolong, tapi rasanya malah aku yang sedang dalam bahaya."
 
@@ -362,7 +367,8 @@ label scene_10:
 
             play sound sfx_action_whoosh_scene13_16
             show shark beast at ease_custom(offscreenright, offscreenleft, 0.5), silhouette
-            pause 0.2
+            # pause 0.2
+            $ renpy.pause(0.2, hard=True)
             show yuura at ease_custom(left, offscreenleft, 0.5)
             
             nd_you_brown "Oi!!! Pelan-pelan!!"
@@ -388,8 +394,8 @@ label scene_10:
             scene inn lorong lantai_1 with fade
             show yuura scared at ease_custom(offscreenright, left, 1.0)
             show shark beast at ease_custom(offscreenright, right, 0.5)
-            pause 1.5
-
+            # pause 1.5
+            $ renpy.pause(1.5, hard=True)
             show yuura none at face_flip, left
 
             hide shark beast
@@ -400,7 +406,8 @@ label scene_10:
             # pause 0.5
             # hide shark_n_sequence
             show shark netral at right
-            pause 4.0
+            # pause 4.0
+            $ renpy.pause(4.0, hard=True)
 
             # show yuura none at left, idle, face_flip
             show shark netral at right, speaking
@@ -488,6 +495,8 @@ label scene_10:
 
                     show shark happy none at ease_custom(offscreenright, right, 0.5)
                     show yuura sad none at ease_custom(offscreenright, center, 1.0)
+
+                    $ renpy.pause(1.5, hard=True)
 
                     nd_narrator_brown "Aku ditarik menuju sebuah papan besar di lantai 2."
 
@@ -608,7 +617,8 @@ label scene_10:
 
                     show yuura at face_flip, idle with dissolve
                     
-                    pause 0.5
+                    # pause 0.5
+                    $ renpy.pause(0.5, hard=True)
                     
                     show yuura at ease_custom(center, offscreenleft, 2.0), idle
                     show shark at idle

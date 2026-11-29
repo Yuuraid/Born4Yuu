@@ -2,6 +2,12 @@
 
 label scene_17:
 
+    # camera:
+    #     xpos 0 ypos 0 zoom 1.0 rotate 0
+    camera
+        # truecenter
+
+    # $ config.allow_skipping = True
     play music bgm_scene3_pria_asing volume 1.0 loop
 
     scene inn ruang_tamu_1 
@@ -260,15 +266,12 @@ label scene_17:
             camera:
                 zoom 2.0
                 xalign 0.15
-                yalign 0.45
+                yalign 0.35
             show yuura at speaking
             nd_you_brown "Aku... Tidak mengerti..."
             show yuura at idle
 
-            camera:
-                zoom 1.0
-                xalign 0.5
-                yalign 0.5
+            camera
 
             hide vid_memory_people_laugh with Dissolve(0.5)
             
@@ -325,7 +328,7 @@ label scene_17:
             camera:
                 zoom 2.0
                 xalign 0.15
-                yalign 0.45
+                yalign 0.35
             show yuura at speaking
             nd_you_brown "Bisakah kita berhenti?"
             show yuura at idle
@@ -405,7 +408,7 @@ label scene_17:
             camera:
                 zoom 2.0
                 xalign 0.15
-                yalign 0.45
+                yalign 0.35
             show yuura sad at speaking
             nd_you_brown "Aku tidak mengerti apa yang kamu ingin sampaikan?"
             
@@ -484,8 +487,9 @@ label scene_17:
             
             camera:
                 zoom 2.0
-                xalign 0.7
-                yalign 0.35
+                xalign 0.8
+                yalign 0.1
+            with dissolve
 
             show pria at speaking
             voice voice_3_17_494_pria_misterius
@@ -495,7 +499,7 @@ label scene_17:
             camera:
                 zoom 2.0
                 xalign 0.15
-                yalign 0.45
+                yalign 0.35
 
             show yuura at speaking
             nd_you_brown "Aku... Aku tak bisa..."
@@ -514,8 +518,8 @@ label scene_17:
             
             camera:
                 zoom 2.0
-                xalign 0.7
-                yalign 0.35
+                xalign 0.8
+                yalign 0.1
 
             voice voice_3_17_499_pria_misterius
             wd_unknown_brown "Apakah kamu pikir Yuura yang dulu seperti gambar itu?"
@@ -543,8 +547,8 @@ label scene_17:
 
             camera:
                 zoom 2.0
-                xalign 0.15
-                yalign 0.4
+                xalign 0.25
+                yalign 0.1
 
             # camera:
             #     zoom 1.5
@@ -636,15 +640,12 @@ label scene_17:
                     camera:
                         zoom 2.0
                         xalign 0.15
-                        yalign 0.45
+                        yalign 0.35
                     show yuura at speaking
                     nd_you_brown "Aku tidak bisa."
                     show yuura at idle
                     
-                    camera:
-                        zoom 1.0
-                        xalign 0.5
-                        yalign 0.5
+                    camera
 
                     show pria sad at speaking
                     voice voice_3_17_518_pria_misterius
@@ -744,7 +745,8 @@ label scene_17:
                         xalign 0.5
                         yalign 0.5
                     with Flash
-                    pause 15
+                    # pause 15
+                    $ renpy.pause(15, hard=True)
                     
                     scene workshop with eye_open
                     # with dissolve
@@ -901,7 +903,8 @@ label scene_17:
                         xalign 0.5
                         yalign 0.5
                     with Flash
-                    pause 250
+                    # pause 250
+                    $ renpy.pause(250, hard=True)
                     
                     play sound sfx_finger_snap
                     # hide vid_memory_pleaseework
@@ -942,7 +945,7 @@ label scene_17:
 
                     show yuura:
                         alpha 1.0
-                        ease 10 alpha 0.5
+                        ease 5 alpha 0.5
                     
                     nd_narrator_brown "Perlahan aku mulai menghilang, melihat pria itu tersenyum bahagia membuatku merasa sangat bahagia. Apakah ini adalah jalan yang benar untukku? Entahlah, aku hanya perlu menjadi diriku sendiri."
                     show yuura at speaking
@@ -972,29 +975,38 @@ label scene_17:
                     stop music fadeout 1.0
                     jump scene_18
         "Aku ingin pergi dari sini":
+            # camera:
+            #     xpos 0 
+            #     ypos 0 
+            #     zoom 1.0 
+            #     rotate 0 
+            #     xalign 0 
+            #     yalign 0
             play music bgm_scene1_foto_foto_kenangan volume 1.0 loop
             show yuura at speaking
             camera:
                 zoom 2.0
                 xalign 0.15
-                yalign 0.45
+                yalign 0.35
             nd_you_brown "Aku ingin pergi dari sini."
             show yuura at idle
 
             camera:
                 zoom 2.0
                 xalign 0.8
-                yalign 0.35
+                yalign 0.1
     
             show pria netral at speaking
             voice voice_3_17_434_pria_misterius
             wd_unknown_brown "Kamu yakin dengan pilihan mu?"
             show pria at idle
 
-            camera:
-                zoom 1.0
-                xalign 0.5
-                yalign 0.5
+            # camera:
+            #     zoom 1.0
+            #     xalign 0.5
+            #     yalign 0.5
+
+            camera
 
             show yuura at speaking
             nd_you_brown "Maaf... Aku tidak bisa di sini..."
@@ -1056,9 +1068,9 @@ label scene_17:
             wd_unknown_brown "Semoga takdir dunia ini mempertemukan kami denganmu kembali."
             show pria at idle
             
-            show yuura at speaking
-            nd_you_brown "Terimakasih..."
-            show yuura at idle
+            # show yuura at speaking
+            # nd_you_brown "Terimakasih..."
+            # show yuura at idle
 
             stop music
             # $ renpy.movie_cutscene("assets/videos/intro-reversed-1.5-faded.webm")
@@ -1072,9 +1084,10 @@ label scene_17:
             show gerbang:
                 zoom 1.0
                 yalign 0.5
-                linear 10 zoom 2.0 yalign 0.4
+                linear 10 zoom 2.0 yalign 0.35
 
-            pause 5
+            # pause 5
+            $ renpy.pause(5.0, hard=True)
 
             # nd_narrator_black "Aku memutuskan pergi keluar penginapan ini."
             

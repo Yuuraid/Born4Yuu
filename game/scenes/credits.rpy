@@ -55,12 +55,12 @@ init python:
         {
             "image": "scenes/credits_meme/slide__0015_slide_11.png",
             "title": "CG Artist",
-            "text": "Niver\n\nGiri\n\nGadjeman\n\nTofu\n\nStephen\n\nTarochips"
+            "text": "Niver\n\nGiri\n\nGadjeman\n\nTofu\n\nStephen Markson\n\nTarochips"
         },
         {
             "image": "scenes/credits_meme/slide__0014_slide_12.png",
             "title": "Sprite Artist",
-            "text": "Niver\n\nTofu\n\nGadjeman\n\nGiri\n\nStephen\n\nTarochips\n\nBli Ari"
+            "text": "Niver\n\nTofu\n\nGadjeman\n\nGiri\n\nStephen Markson\n\nTarochips\n\nBli Ari"
         },
         {
             "image": "scenes/credits_meme/slide__0013_slide_13.png",
@@ -212,6 +212,7 @@ screen slide_viewer(slides):
 
 
 label scene_credits:
+    camera
     scene white
     # "this is credits"
 
@@ -227,6 +228,7 @@ label scene_credits:
 
     hide screen slide_viewer with dissolve
 
+    $ persistent.game_completed = True
     show screen centered_typewriter("Tamat", speed=15) with dissolve
 
     pause

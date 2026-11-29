@@ -9,7 +9,8 @@ label scene_11:
 
     show yuura netral at face_flip, ease_custom(offscreenleft, offscreenright, 15.0) zorder 10
     
-    pause 2.0
+    # pause 2.0
+    $ renpy.pause(2.0, hard=True)
     show josua netral at ease_custom(offscreenright, left, 10.0), idle
     show ibe netral at ease_custom(offscreenright, right, 10.0), idle
 
@@ -18,14 +19,14 @@ label scene_11:
     show josua eff_exclamation_r at speaking, left
     show ibe at idle, right
     voice voice_2_11_163_josua
-    wd_josua_brown "{font=alien}Be be Yuura tadi Ibe, gokil juga baru nyampe udah ketemu artis kita{/font}\n(Be be Yuura tadi Ibe, gokil juga baru nyampe udah ketemu artis kita.)"
+    wd_unknown_brown "{font=alien}Ibe be Yuura tadi Ibe, gokil juga baru nyampe udah ketemu artis kita{/font}\n(Be be Yuura tadi Ibe, gokil juga baru nyampe udah ketemu artis kita.)"
 
     # play sound people chatter
 
     show ibe at speaking
     show josua none at idle
     voice voice_2_11_164_ibe
-    wd_ibe_brown "{font=alien}Yuura? kamu yakin itu Yuura?{/font}\n(Yuura? kamu yakin itu Yuura?)"
+    wd_ibe_brown "{font=alien}Yuura? kamu yakin itu Yuura?{/font}\n(Yuura? kamu yakin itu Yuura Jos?)"
 
     show ibe at idle
     show josua at speaking
@@ -83,7 +84,8 @@ label scene_11:
     # pause 0.3
     # play sound sfx_api_aergia_burning volume 0.8 loop
     show axia hurt at shake
-    pause 0.4
+    # pause 0.4
+    $ renpy.pause(0.4, hard=True)
     play sound sfx_api_aergia_burning volume 0.8 loop
     nd_narrator_brown "Api langsung membakar Axiaregis{nw}"
     extend "."

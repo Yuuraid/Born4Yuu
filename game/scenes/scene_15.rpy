@@ -2,6 +2,7 @@
 
 label scene_15:
     # play music bgm_scene15_feint volume 1.0 loop
+    camera
     stop music fadeout 1.0
     scene inn ruang_kerja with Dissolve(1.0)
 
@@ -203,7 +204,7 @@ label scene_15:
         yalign 0.25
 
     voice voice_3_15_270_axiaregis_3
-    show axia at custom_sprite_pos(x=0.3) with ease
+    show axia sassy at custom_sprite_pos(x=0.3) with ease
     extend " I?" # im atau I'm nih?
     show axia at idle
 
@@ -289,7 +290,7 @@ label scene_15:
                 yalign 0.0
             # play music bgm_scene15_feint volume 1.0 loop
             show layer master at shake
-            show axia at right with ease
+            show axia cute at right with ease
             show yuura at speaking
             nd_you_brown "ARGhhh Lepas!"
             show yuura at idle
@@ -315,7 +316,7 @@ label scene_15:
             play sound sfx_fathanil_roar_only
             extend " Fathanil!!!!{nw}"
             
-            show axia at speaking
+            show axia sassy eff_question_mark_r at speaking
             voice voice_3_15_283_axiaregis
             wd_axiaregis_brown "Huh?{nw}"
             show axia at idle
@@ -404,7 +405,7 @@ label scene_15:
             wd_axiaregis_brown "Ayo kita bertarung."
             show axia at idle
 
-            $ config.allow_skipping = False
+            # $ config.allow_skipping = False
 
             show rian at speaking
             voice voice_3_15_295_rian
@@ -457,7 +458,8 @@ label scene_15:
 
             play music bgm_scene15_pursuit volume 1.0 loop
             show white at white_flicker
-            pause 1.0
+            # pause 1.0
+            $ renpy.pause(1.0, hard=True)
             hide white
             scene white with Flash
             scene arena with slashht
@@ -465,6 +467,7 @@ label scene_15:
             
             show axia sassy at right, idle with easeinleft
             show rian angry at left, idle with easeinright
+            $ renpy.pause(0.5, hard=True)
 
             show screen lp_display(player = rian_lp, x_align = 0.1) as rian_hp
             show screen lp_display(player = axia_lp, x_align = 0.9) as axia_hp
@@ -502,7 +505,8 @@ label scene_15:
                 pause 0.5
                 linear 0.2 xzoom 0.0
                 # Flip back to 0 width
-            pause 1.2
+            # pause 1.2
+            $ renpy.pause(1.2, hard=True)
             # pause 1.0
             # play sound sfx_card_flip
             show card_ilya_von_eizbern:
@@ -512,6 +516,7 @@ label scene_15:
                 xzoom 0.0
                 linear 0.2 xzoom 1.0
                 # linear 0.5 zoom 5.0
+            $ renpy.pause(0.2, hard=True)
             
             voice voice_3_15_297_axiaregis
             wd_axiaregis_brown "Aku Summon Ilya dengan attack 300 ke arena!"
@@ -527,7 +532,8 @@ label scene_15:
                 yalign 0.5
                 linear 0.2 zoom 1.0 xalign 0.2 yalign 0.5
 
-            pause 1.0
+            # pause 1.0
+            $ renpy.pause(1.0, hard=True)
 
             play sound sfx_action_gigit_roket_scene14
             show card_fatanil:
@@ -588,7 +594,8 @@ label scene_15:
                 pause 0.5
                 linear 0.2 xzoom 0.0
                 # Flip back to 0 width
-            pause 1.2
+            # pause 1.2
+            $ renpy.pause(1.2, hard=True)
             show card_kanna_Kamui_human:
                 # Expand front face
                 xalign 0.5
@@ -597,7 +604,8 @@ label scene_15:
                 linear 0.2 xzoom 1.0
                 # linear 0.5 zoom 5.0
 
-            pause 1.0
+            # pause 1.0
+            $ renpy.pause(1.0, hard=True)
 
             voice voice_3_15_302_axiaregis
             wd_axiaregis_brown "Lalu aku akan korbankan Ilya dengan menggunakan skill Kanna."
@@ -612,7 +620,8 @@ label scene_15:
                 yalign 0.5
                 linear 0.2 zoom 1.0 xalign 0.8 yalign 0.5
             
-            pause 1.0
+            # pause 1.0
+            $ renpy.pause(1.0, hard=True)
             play sound sfx_ilya_teriak
             hide card_ilya_von_eizbern with dusted
             show card_kanna_Kamui_human:
@@ -630,7 +639,8 @@ label scene_15:
                 yalign 0.5
                 linear 0.2 zoom 1.0 xalign 0.5 yalign 0.5
             with Flash
-            pause 3.0
+            # pause 3.0
+            $ renpy.pause(3.0, hard=True)
 
             show card_dragon_kanna:
                 xalign 0.8
@@ -654,7 +664,8 @@ label scene_15:
                 xalign 0.7 
             with ease
 
-            pause 0.2
+            # pause 0.2
+            $ renpy.pause(0.2, hard=True)
 
             scene arena
             show axia netral at right, idle
@@ -685,7 +696,8 @@ label scene_15:
                 xalign 0.5 
                 yalign 0.5
                 linear 0.2 zoom 1.0 xalign 0.5 yalign 0.5
-            pause 0.2
+            # pause 0.2
+            $ renpy.pause(0.2, hard=True)
             show card_dragon_kanna:
                 xalign 0.9
             with ease
@@ -736,7 +748,8 @@ label scene_15:
                 pause 0.5
                 linear 0.2 xzoom 0.0
                 # Flip back to 0 width
-            pause 1.2
+            # pause 1.2
+            $ renpy.pause(1.2, hard=True)
             play sound sfx_shark_roar
             show card_javanese_shark:
                 # Expand front face
@@ -762,6 +775,8 @@ label scene_15:
                 linear 0.5 zoom 1.2 alpha 0.7
                 linear 0.5 zoom 1.0 alpha 1.0
 
+            $ renpy.pause(1.0, hard=True)
+
             voice voice_3_15_316_rian
             wd_rian_brown "Aku aktifkan, Gigi Hiu!"
             
@@ -772,16 +787,19 @@ label scene_15:
                 xalign 1.5
                 yalign 0.5
                 linear 0.2 xalign 0.8
-            pause 0.2
+            # pause 0.2
+            $ renpy.pause(0.2, hard=True)
             show card_javanese_shark:
                 xalign 0.7
             with ease
             play sound sfx_shark_bite
             show card_dragon_kanna at shake
-            pause 0.4
+            # pause 0.4
+            $ renpy.pause(0.4, hard=True)
             show card_javanese_shark:
                 xalign 0.2
             with ease
+            $ renpy.pause(0.5, hard=True)
 
             voice voice_3_15_317_rian
             wd_rian_brown "Dengan menggunakan Gigi Hiu, aku mengurangi attack dari Kanna sebesar 2000."
@@ -832,13 +850,16 @@ label scene_15:
                 pause 0.5
                 linear 0.2 xzoom 0.0
                 # Flip back to 0 width
-            pause 1.2
+            # pause 1.2
+            $ renpy.pause(1.2, hard=True)
             show card_zoo_hunter:
                 # Expand front face
                 xalign 0.5
                 yalign 0.5
                 xzoom 0.0
                 linear 0.2 xzoom 1.0
+
+            $ renpy.pause(0.2, hard=True)
 
             voice voice_3_15_322_axiaregis
             wd_axiaregis_brown "Aku lakukan Chain Card, dan mengaktifkan Zoo Hunter!"
@@ -857,6 +878,8 @@ label scene_15:
                 xalign 0.5 
                 yalign 0.5
                 linear 0.2 zoom 1.0 xalign 0.45 yalign 0.5
+
+            $ renpy.pause(0.2, hard=True)
 
             voice voice_3_15_323_axiaregis
             wd_axiaregis_brown "Dengan begitu semua tipe binatang milikmu akan hancur dan dikirim ke kuburan."
@@ -889,14 +912,15 @@ label scene_15:
             voice voice_3_15_327_rian
             wd_rian_brown "Aktifkan Fatanil dari kuburan!"
             
-            play sound sfx_fathanil_roar
+            play sound sfx_fathanil_roar_only
             show card_fatanil:
                 zoom 1.0
                 xalign 0.5 
                 yalign 0.5
             with dusted
 
-            pause 5.0
+            # pause 5.0
+            $ renpy.pause(4.0, hard=True)
 
             show card_fatanil:
                 xalign 0.2
@@ -907,6 +931,8 @@ label scene_15:
                 xalign 0.5 
                 yalign 0.5
                 linear 0.2 zoom 1.0 xalign 0.8 yalign 0.5
+
+            $ renpy.pause(0.2, hard=True)
 
             voice voice_3_15_328_rian
             wd_rian_brown "Aku akan menggabungkannya dengan Cyber Dragon!"
@@ -930,6 +956,8 @@ label scene_15:
                 yalign 0.5
                 linear 0.5 zoom 1.0 xalign 0.5 yalign 0.5
 
+            $ renpy.pause(0.5, hard=True)
+
             voice voice_3_15_329_rian
             wd_rian_brown "Datanglah! Mecha Fatanil!"
 
@@ -945,6 +973,8 @@ label scene_15:
                 xalign 0.5 
                 yalign 0.5
                 linear 0.5 zoom 1.0 xalign 0.8 yalign 0.5
+
+            $ renpy.pause(0.5, hard=True)
 
             voice voice_3_15_331_rian
             wd_rian_brown "Manusia Kecoa Terbang!"
@@ -973,7 +1003,8 @@ label scene_15:
                 yalign 0.5
             with dissolve
 
-            pause 0.2
+            # pause 0.2
+            $ renpy.pause(0.2, hard=True)
 
             play sound sfx_mecha_fathanil_roar
             play sound2 sfx_mecha_kecoak_roar
@@ -993,7 +1024,7 @@ label scene_15:
             show rian angry at left, idle 
             with dissolve
 
-            show axia at shake
+            show axia at right, shake
             $ axia_lp.current_lp = 8000
             show screen lp_display(player = axia_lp)
             $ axia_lp.change_lp(-4000)
@@ -1098,7 +1129,8 @@ label scene_15:
                 pause 0.5
                 linear 0.2 xzoom 0.0
                 # Flip back to 0 width
-            pause 1.2
+            # pause 1.2
+            $ renpy.pause(1.2, hard=True)
             play sound sfx_senko_roar
             show card_senko:
                 # Expand front face
@@ -1162,7 +1194,7 @@ label scene_15:
             wd_axiaregis_brown "ANYEEEEEEEEEE!!!"
             # show axia at idle
 
-            $ config.allow_skipping = True
+            # $ config.allow_skipping = True
 
             play music bgm_scene8_awkward volume 1.0 loop
             scene inn ruang_tamu_2 with fade
@@ -1171,6 +1203,8 @@ label scene_15:
             show yuura sad at center
             show rian netral at right
             with easeinright
+
+            $ renpy.pause(0.5, hard=True)
 
             nd_narrator_brown "Rian terus berlari tanpa peduli dengan teriakan Axiaregis, aku yang masih tidak mengerti dengan mereka hanya bisa diam membisu."
             

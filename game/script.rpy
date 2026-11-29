@@ -1,4 +1,6 @@
-﻿
+﻿default persistent.game_completed = False
+
+
 label start:
 
     jump scene_1

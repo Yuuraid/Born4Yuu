@@ -11,7 +11,7 @@ label scene_2:
     # with Dissolve(2.0)
     
     # BG: inn lorong pagi
-
+    camera
     scene transition_screen orange concentrationline02_w with dissolve
     show yuura scared at center, speaking with easeinright
 
@@ -90,7 +90,8 @@ label scene_2:
         ease 15.0 yalign 0.5
     with dissolve
 
-    pause 5.0
+    # pause 5.0
+    $ renpy.pause(5.0, hard=True)
 
     scene inn rooftop
     show yuura netral eff_exclamation_y at center, speaking

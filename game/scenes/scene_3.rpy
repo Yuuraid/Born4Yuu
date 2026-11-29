@@ -2,6 +2,7 @@
 
 label scene_3:
     # play music bgm_scene3_forest_w_ambience volume 1.0 loop
+    camera
     play sound sfx_ambience_grasak_grusuk_daun_scene3
     scene transition_screen orange concentrationline02_w with dissolve
     show yuura scared at center, speaking with easeinright
@@ -37,7 +38,8 @@ label scene_3:
     stop music fadeout 1.0
     play music bgm_scene3_pria_asing volume 1.0 fadein 2.0 fadeout 2.0 loop
     
-    pause 0.2
+    # pause 0.2
+    $ renpy.pause(0.2, hard=True)
     voice voice_1_3_19_pria_misterius
     wd_unknown_brown "Capek kan? Lari-lari."
     
@@ -97,18 +99,21 @@ label scene_3:
         xpos 0.0
         linear 10.0 xalign 1.0
     with dissolve
-    pause 4.0
+    # pause 4.0
+    $ renpy.pause(4.0, hard=True)
     scene cg_arc_1_scene_03_shoot_2:
         xpos -1.0
         linear 10.0 xalign 0.0
     with dissolve
-    pause 6.0
+    # pause 6.0
+    $ renpy.pause(6.0, hard=True)
     scene cg_arc_1_scene_03_shoot_3:
         xalign 0.5
         ypos -0.5
         linear 5.0 ypos -0.4
     with dissolve
-    pause 4.0
+    # pause 4.0
+    $ renpy.pause(4.0, hard=True)
     $ unlock_cg("cg_arc_1_scene_03_shoot_4")
     scene cg_arc_1_scene_03_shoot_4:
         zoom 1.05
@@ -117,7 +122,8 @@ label scene_3:
         linear 2.0 zoom 1.0
     with Flash
 
-    pause 1.5
+    # pause 1.5
+    $ renpy.pause(1.5, hard=True)
 
     nd_narrator_brown "Aku mengangkat kepalaku dan melihat seseorang berdiri di hadapanku, dengan jubah panjang dan topi fedora yang menutupi wajahnya."
     

@@ -2,6 +2,7 @@
 
 label scene_4:
     # play music bgm_scene3_forest volume 1.0 loop
+    camera
     play sound sfx_ambience_grasak_grusuk_daun_scene3 volume 0.5 loop
     scene transition_screen orange concentrationline02_w with dissolve
     show yuura netral eff_sweat_w at center, speaking with easeinright
@@ -29,7 +30,8 @@ label scene_4:
     show yuura none netral at right, face_flip, speaking
     with fade
     show haruto happy at left with easeinleft
-    pause 0.5
+    # pause 0.5
+    $ renpy.pause(0.5, hard=True)
     
     show yuura none netral at right, face_default, speak_in_mind
     # nd_narrator_brown "Tanpa ku sadari seseorang datang menghampiriku dari belakang, membuatku berteriak kencang"

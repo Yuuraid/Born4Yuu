@@ -2,12 +2,15 @@
 
 label scene_7:
     
+    camera
     scene black with fade
 
     nd_narrator_black "Setelah menyelesaikan makananku, aku berjalan-jalan di sekitar penginapan untuk mencari cara keluar dari sini."
     
     scene inn lorong with fade
     show yuura netral at ease_custom(offscreenleft, center, 1.8), face_flip
+
+    $ renpy.pause(1.8, hard=True)
 
     nd_narrator_brown "Aku menyusuri tiap lorong penginapan yang tak kukenali, mencari informasi ke setiap sudut mengenai bangunan ini."
 
@@ -28,7 +31,8 @@ label scene_7:
     # To use ease_custom if you need to flip the image, you put flip after the ease_custom function
     play sound sfx_action_whoosh_scene13_16
     show yuura none at face_flip, ease_custom(center, offscreenleft, 0.5)
-    pause 0.5
+    # pause 0.5
+    $ renpy.pause(0.5, hard=True)
     camera:
         zoom 1.0
         xalign 0.0
@@ -49,6 +53,8 @@ label scene_7:
     
     show yuura at ease_custom(center, left, 0.8), idle
     show dityo netral mahakarya at ease_custom(offscreenright, right, 0.8), speaking, silhouette
+    
+    $ renpy.pause(0.8, hard=True)
     
     voice voice_2_7_75_dityo
     wd_unknown_brown "Ane!!! Stop!!!"

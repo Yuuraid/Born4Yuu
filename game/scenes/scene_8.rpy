@@ -96,7 +96,8 @@ label scene_8:
     
     show yuura at ease_custom(right, offscreenleft, 1.5), speaking
     show shark at face_flip, idle
-    pause 1.0
+    # pause 1.0
+    $ renpy.pause(1.0, hard=True)
     show shark netral eff_sweat_w at speaking
     voice voice_2_8_86_shark
     wd_shark_brown "T-tunggu anee a-aku.."

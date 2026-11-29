@@ -2,11 +2,12 @@
 
 label scene_16:
 
-    define config.allow_skipping = False
+    # define config.allow_skipping = False
     scene inn halaman
     camera:
         zoom 1.0
         truecenter
+    camera
     play music bgm_scene15_judgment volume 1.0 loop
     $ renpy.music.set_volume(0.3, channel="music")
     show aergia psycho at idle, right
@@ -801,14 +802,19 @@ label scene_16:
         xoffset 200
         ease .5 xoffset 600
 
+    # $ renpy.pause(0.5, hard=True)
+
     camera:
         zoom 1.5 xoffset -400
     with wipe_kiri(.5)
 
+    $ renpy.pause(0.5, hard=True)
+
     play sound sfx_shadow_dash_2
     hide dawam
     with wipe_kanan(.5)
-    pause .5
+    # pause .5
+    $ renpy.pause(0.5, hard=True)
     
     transform cin_atas:
         xpos 0 ypos -360
@@ -925,6 +931,7 @@ label scene_16:
     with dissolve
 
     play sound sfx_body_fall
+    $ renpy.pause(0.75, hard=True)
     nd_narrator_brown "Tepat sebelum menghantam tanah, Aergia langsung melapisi tubuhnya dengan energi pertahanan!"
 
     scene inn gudang outside:
@@ -946,6 +953,7 @@ label scene_16:
     with wipe_kanan(.5)
 
     play sound sfx_body_fall
+    $ renpy.pause(0.75, hard=True)
     nd_narrator_brown "Dawam mendarat dengan selamat setelah melancarkan serangan serangan udara yang bukan keahliannya." 
     define irisoutdawam = ImageDissolve("assets/effects/fade.png", 1.0, 8)
 
@@ -959,6 +967,8 @@ label scene_16:
         matrixcolor TintMatrix("#ffffff")
         ease 1.0 zoom 1.0 yoffset 700 xoffset 200 matrixcolor TintMatrix("#000000")
 
+    $ renpy.pause(1.0, hard=True)
+
     nd_narrator_brown "Meski begitu, ia tetap waspada sambil memperhatikan jelas kabut debu yang kian memudar."
     
     hide dawam full_angry
@@ -967,7 +977,8 @@ label scene_16:
     show black as atas at cin_atas
     show black as bawah at cin_bawah
     
-    pause 1.5
+    # pause 1.5
+    $ renpy.pause(1.5, hard=True)
     
     show dawam full_angry:
         truecenter
@@ -975,24 +986,29 @@ label scene_16:
         yoffset 700
         ease .35 xoffset 500
     # with moveinright
-    pause .5
+    $ renpy.pause(0.85, hard=True)
+    # pause .5
+
     nd_narrator_brown "------!!!!"
     
     # play sound tanah retak
     show black as atas at cin_out_atas
     # pause
     show black as bawah at cin_out_bawah
-    pause 1.0
+    # pause 1.0
+    $ renpy.pause(0.1, hard=True)
     hide atas
     hide bawah
     
     show dawam:
         ease .5 yoffset 700 
+    $ renpy.pause(0.5, hard=True)
     play sound sfx_time_rewind_4
     show inn gudang outside:
         linear .5 matrixcolor TintMatrix("#ffffff")
     with circleirisout
-    pause 1.0
+    # pause 1.0
+    $ renpy.pause(0.5, hard=True)
 
     play sound sfx_api_aergia
     show dawam:
@@ -1008,9 +1024,11 @@ label scene_16:
         linear .05 yoffset 0
         linear .05 yoffset 180
         linear .5 yoffset 0
-    pause .1
+    # pause .1
+    $ renpy.pause(0.1, hard=True)
     hide dawam with dissolve
-    pause .2
+    # pause .2
+    $ renpy.pause(0.2, hard=True)
     play sound sfx_api_aergia_burning
     show pe purple_flame flame_front as f1:
         zoom .75 yoffset 160 xoffset 1000
@@ -1084,7 +1102,7 @@ label scene_16:
         zoom 1.75 xoffset -720 yoffset -405
     with wipe_j_bawah(1.0)
 
-    pause 1.0
+    # pause 1.0
 
     show layer master at looping_shake
     show pe red_blast full_CG:
@@ -1148,7 +1166,8 @@ label scene_16:
     
     play sound sfx_body_fall
 
-    pause 1.0
+    # pause 1.0
+    $ renpy.pause(1.0, hard=True)
 
     play sound sfx_shadow_dash_1
     show flame_front behind dawam at custom_sprite_pos(x=-4.0, y=0.5), silhouette
@@ -1327,10 +1346,7 @@ label scene_16:
     stop sound2
 
     scene black
-    camera:
-        xalign 0.5
-        yalign 0.5
-        zoom 1.0
+    camera
     with fade
 
     # play sound kretek tangan
